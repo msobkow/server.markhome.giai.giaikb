@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-saxloader/src/main/resources"
+		BasePackageName="$CalcSchemaBaseSrcDir$-saxloader/src/main/java"
 		SubPackageName="META-INF/xsd"
 		ExpansionClassName="$SchemaName$StructuredXSD"
 		ExpansionKeyName="$SchemaName$StructuredXSD"

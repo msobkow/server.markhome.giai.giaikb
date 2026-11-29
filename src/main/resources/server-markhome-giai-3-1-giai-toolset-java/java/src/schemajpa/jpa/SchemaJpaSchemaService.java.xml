@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-jpa/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-jpa/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$.jpa"
 		ExpansionClassName="$SchemaName$JpaSchemaServiceJava"
 		ExpansionKeyName="$SchemaName$JpaSchemaServiceJava"

@@ -37,7 +37,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-core/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-core/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$.buff"
 		ExpansionClassName="$SchemaName$Buff$TableName$By$Suffix$KeyJava"
 		ExpansionKeyName="$SchemaName$Buff$TableName$By$Suffix$KeyJava"

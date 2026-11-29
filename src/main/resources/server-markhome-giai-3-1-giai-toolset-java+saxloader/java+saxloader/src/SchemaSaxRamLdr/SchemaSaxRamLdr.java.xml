@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-saxramldr/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-saxramldr/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$saxramldr"
 		ExpansionClassName="$SchemaName$SaxRamLdrJava"
 		ExpansionKeyName="$SchemaName$SaxRamLdrJava"

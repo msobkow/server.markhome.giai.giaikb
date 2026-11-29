@@ -49,7 +49,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-prot/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-prot/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$prot"
 		ExpansionClassName="I$SchemaName$Prot$TableName$PKeyJava"
 		ExpansionKeyName="I$SchemaName$Prot$TableName$PKeyJava"

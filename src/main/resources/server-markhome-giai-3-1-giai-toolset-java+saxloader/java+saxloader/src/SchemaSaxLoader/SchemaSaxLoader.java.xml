@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-saxloader/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-saxloader/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$saxloader"
 		ExpansionClassName="$SchemaName$SaxLoaderJava"
 		ExpansionKeyName="$SchemaName$SaxLoaderJava"

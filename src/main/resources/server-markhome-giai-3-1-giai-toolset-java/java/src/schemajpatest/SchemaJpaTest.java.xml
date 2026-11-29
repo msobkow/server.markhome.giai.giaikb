@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-jpatest/src/main/java"
+		BasePackageName="$CalcSchemaBaseSrcDir$-jpatest/src/main/java"
 		SubPackageName="$reference ManufacturingSchema lower JavaPackage$.$reference ManufacturingSchema lower SchemaName$jpatest"
 		ExpansionClassName="$SchemaName$JpaTestJava"
 		ExpansionKeyName="$SchemaName$JpaTestJava"

@@ -30,6 +30,8 @@
 	Revision="3.0"
 	Descr="Top level rules for creating Java 25 files">
 
+	<GenRule GenDef="Object" Name="CalcSchemaBaseSrcDir">$reference ManufacturingSchema TopProjectDomainName$/$lower reference ManufacturingSchema TopProjectName$-$lower reference ManufacturingSchema VUnderVersion$/$lower reference ManufacturingSchema TopProjectName$-$lower reference ManufacturingSchema VUnderVersion$-$lower reference ManufacturingSchema SchemaName$/$lower reference ManufacturingSchema TopProjectName$-$lower reference ManufacturingSchema VUnderVersion$-$lower reference ManufacturingSchema SchemaName$</GenRule>
+
 	<GenRule GenDef="Object" Name="ExplainCodeVis">$switch CodeVis
 		Public ExplainCodeVisPublic
 		Protected ExplainCodeVisProtected
