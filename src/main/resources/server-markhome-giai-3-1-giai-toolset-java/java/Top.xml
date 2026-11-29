@@ -42,7 +42,7 @@
 	<GenRule GenDef="SchemaDef" Name="top">$FullSetSchemaFiles$</GenRule>
 	<GenRule GenDef="SchemaDef" Name="FullSetSchemaFiles">$iterate SchemaRefs( each FullSetSchemaFiles empty empty )$$AllSchemaFiles$</GenRule>
 	<GenRule GenDef="SchemaDef" Name="AllSchemaFiles">$schemaPubFiles$$schemaProtFiles$$schemaFiles$</GenRule>
-	<GenRule GenDef="SchemaRef" Name="FullSetSchemaFiles">$reference RefSchema reference PushManufacturingSchema AllSchemaFiles$$reference PopManufacturingSchema$</GenRule>
+	<GenRule GenDef="SchemaRef" Name="FullSetSchemaFiles">$reference RefSchema reference PushManufacturingSchema AllSchemaFiles$$reference PopManufacturingSchema empty$</GenRule>
 
 	<GenRule GenDef="Relation" Name="ToTableHasClassCode"
 		>$reference ToTable HasClassCode$</GenRule>
