@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-rust"
+		BasePackageName="$CalcSchemaBaseSrcDir$-rust"
 		SubPackageName=""
 		ExpansionClassName="RustDotGitIgnore"
 		ExpansionKeyName="$SchemaName$RustDotGitIgnore"

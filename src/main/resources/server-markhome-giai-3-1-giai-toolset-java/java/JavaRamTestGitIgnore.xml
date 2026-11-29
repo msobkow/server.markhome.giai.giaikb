@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-ramtest"
+		BasePackageName="$CalcSchemaBaseSrcDir$-ramtest"
 		SubPackageName=""
 		ExpansionClassName="JavaRamTestDotGitIgnore"
 		ExpansionKeyName="$SchemaName$JavaRamTestDotGitIgnore"

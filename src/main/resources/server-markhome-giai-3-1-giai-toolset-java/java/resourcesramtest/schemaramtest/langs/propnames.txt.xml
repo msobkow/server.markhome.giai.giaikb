@@ -34,7 +34,7 @@
 			GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-ramtest/src/main/resources"
+		BasePackageName="$CalcSchemaBaseSrcDir$-ramtest/src/main/resources"
 		SubPackageName="$lower DefTopProjectName$.$lower DefVUnderVersion$.$lower DefSubProjectName$.$lower DefSchemaName$ramtest.langs"
 		ExpansionClassName="$SchemaName$RamTestPropnamesTxt"
 		ExpansionKeyName="$SchemaName$RamTestPropnamesTxt"

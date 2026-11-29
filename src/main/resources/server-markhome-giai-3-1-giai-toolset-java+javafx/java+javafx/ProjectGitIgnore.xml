@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-javafx"
+		BasePackageName="$CalcSchemaBaseSrcDir$-javafx"
 		SubPackageName=""
 		ExpansionClassName="JavaFXDotGitIgnore"
 		ExpansionKeyName="$SchemaName$JavaFXDotGitIgnore"

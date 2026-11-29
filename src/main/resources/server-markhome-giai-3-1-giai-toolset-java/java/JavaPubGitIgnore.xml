@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackageName$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-pub"
+		BasePackageName="$CalcSchemaBaseSrcDir$-pub"
 		SubPackageName=""
 		ExpansionClassName="JavaPubDotGitIgnore"
 		ExpansionKeyName="$SchemaName$JavaPubDotGitIgnore"

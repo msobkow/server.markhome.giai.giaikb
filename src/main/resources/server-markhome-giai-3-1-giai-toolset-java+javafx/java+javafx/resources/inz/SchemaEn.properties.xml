@@ -34,7 +34,7 @@
 		GenerateOnce="false"
 		ModuleName="$reference ManufacturingSchema lower JavaPackage$"
 		SourceBundle="java"
-		BasePackageName="$TopProjectDomainName$/$TopProjectMfgVersion$/$reference ManufacturingSchema SchemaProjectName$-javafx/src/main/resources"
+		BasePackageName="$CalcSchemaBaseSrcDir$-javafx/src/main/resources"
 		SubPackageName="inz"
 		ExpansionClassName="$SchemaName$ResourcesInzEnProperties"
 		ExpansionKeyName="$SchemaName$ResourcesInzEnProperties"
